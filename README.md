@@ -14,3 +14,12 @@ Komplettera denna del med instruktioner för dina egna skript och playbooks unde
 Kör kommandon från projektets rotkatalog om inget annat anges.
 
 Publicera aldrig autentiseringsuppgifter, känslig information eller verkliga personuppgifter.
+
+
+bash scripts/analyze-log.sh
+cat reports/errors.txt
+wc -l reports/errors.txt
+
+Running the script more than once doesnt double the output and cat/wc commands confirms that everything was working correctly.
+
+
