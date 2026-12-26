@@ -23,3 +23,11 @@ wc -l reports/errors.txt
 Running the script more than once doesnt double the output and cat/wc commands confirms that everything was working correctly.
 
 
+grep '^backup_enabled=' config/database.conf
+bash scripts/backups.sh
+
+First command shows if backups are enabled. The script will then create a backup of the current database.conf and put it in backups/, update backups to enabled and then print the row where it says backups_enabled=true.
+
+Running the script again doesn't change config/database.conf, but it will still replace the backup. An improvement would be to not make backups if no change is made.
+
+
