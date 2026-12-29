@@ -31,3 +31,12 @@ First command shows if backups are enabled. The script will then create a backup
 Running the script again doesn't change config/database.conf, but it will still replace the backup. An improvement would be to not make backups if no change is made.
 
 
+
+## Playbook/Ansible
+
+Playbook used is under ansible/playbook.yml using the inventory file in ansible/inventory.yml.
+
+It will do 2 tasks when ran:
+
+1. Create a folder in backup/managed with the permissions 750
+2. Change max connections in config/database.conf to 150 and change the permissions to 640.
